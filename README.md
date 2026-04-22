@@ -4,9 +4,13 @@ This project analyzes survey data from data professionals using Power BI. The re
 
 ## Project Files
 
-- Power BI - Project raw data.xlsx: Source survey dataset.
-- PowerBi PortFolio Project.pbix: Power BI report file with model, measures, and visuals.
-- Dashboard  PowerBi Project.PNG: Final dashboard snapshot.
+- powerbi-survey-raw-data.xlsx: Source survey dataset.
+- powerbi-survey-dashboard.pbix: Power BI report file with model, measures, and visuals.
+- powerbi-dashboard-preview.png: Final dashboard snapshot.
+
+## Dashboard Preview
+
+![Data Professional Survey Dashboard](powerbi-dashboard-preview.png)
 
 ## Objectives
 
